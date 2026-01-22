@@ -1,0 +1,11 @@
+# Security
+.env
+
+# System & Python Junk
+venv/
+__pycache__/
+*.pyc
+
+# Data (Users should upload their own)
+*.pdf
+faiss_index/
